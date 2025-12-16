@@ -1,0 +1,833 @@
+{
+  "generated_at": "2025-12-04T20:40:48.067040",
+  "total_assets": 13,
+  "assets": [
+    {
+      "id": "alexandraMartinezCV.txt",
+      "director": "dir_01_alexandraMartinez",
+      "type": "document",
+      "last_updated": "2025-12-04T20:22:01.170746",
+      "path": "./POC_Director_Library\\dir_01_alexandraMartinez\\alexandraMartinezCV.txt",
+      "tags": {
+        "artistic_qualities": [
+          "Luxury",
+          "Cinematic",
+          "Action"
+        ],
+        "technical_qualities": [
+          "Studio lighting",
+          "Crane shots",
+          "Anamorphic",
+          "VFX"
+        ],
+        "industry_experience": [
+          "Automotive",
+          "Fashion",
+          "Sports",
+          "Technology"
+        ],
+        "keywords": [
+          "Automotive",
+          "Fashion",
+          "Sports",
+          "Technology",
+          "Luxury",
+          "Cinematic",
+          "Action",
+          "Studio lighting",
+          "Crane shots",
+          "Anamorphic",
+          "VFX",
+          "Mercedes-Benz",
+          "Nike",
+          "Apple"
+        ]
+      },
+      "industries": [
+        "Automotive",
+        "Fashion",
+        "Sports",
+        "Technology"
+      ],
+      "styles": [
+        "Luxury",
+        "Cinematic",
+        "Action"
+      ],
+      "techs": [
+        "Studio lighting",
+        "Crane shots",
+        "Anamorphic",
+        "VFX"
+      ]
+    },
+    {
+      "id": "alexandraMartinezResume.pdf",
+      "director": "dir_01_alexandraMartinez",
+      "type": "document",
+      "last_updated": "2025-12-04T20:22:30.434090",
+      "path": "./POC_Director_Library\\dir_01_alexandraMartinez\\alexandraMartinezResume.pdf",
+      "tags": {
+        "artistic_qualities": [
+          "Cinematic",
+          "Luxury",
+          "Documentary",
+          "Naturalistic",
+          "VFX",
+          "Minimalist",
+          "Action",
+          "Emotional"
+        ],
+        "technical_qualities": [
+          "VFX"
+        ],
+        "industry_experience": [
+          "Fashion",
+          "Automotive",
+          "Technology",
+          "Sports",
+          "CPG",
+          "Entertainment",
+          "Beauty"
+        ],
+        "keywords": [
+          "Fashion",
+          "Automotive",
+          "Technology",
+          "Sports",
+          "CPG",
+          "Entertainment",
+          "Beauty",
+          "Cinematic",
+          "Luxury",
+          "Documentary",
+          "Naturalistic",
+          "VFX",
+          "Minimalist",
+          "Action",
+          "Emotional",
+          "VFX",
+          "Nike",
+          "Apple",
+          "Mercedes-Benz",
+          "Sony"
+        ]
+      },
+      "industries": [
+        "Fashion",
+        "Automotive",
+        "Technology",
+        "Sports",
+        "CPG",
+        "Entertainment",
+        "Beauty"
+      ],
+      "styles": [
+        "Cinematic",
+        "Luxury",
+        "Documentary",
+        "Naturalistic",
+        "VFX",
+        "Minimalist",
+        "Action",
+        "Emotional"
+      ],
+      "techs": [
+        "VFX"
+      ]
+    },
+    {
+      "id": "carVid_1.mp4",
+      "director": "dir_01_alexandraMartinez",
+      "type": "video",
+      "last_updated": "2025-12-04T20:24:07.112552",
+      "path": "./POC_Director_Library\\dir_01_alexandraMartinez\\carVid_1.mp4",
+      "tags": {
+        "artistic_qualities": [
+          "Cinematic",
+          "Luxury"
+        ],
+        "technical_qualities": [
+          "Studio lighting setups"
+        ],
+        "industry_experience": [
+          "Automotive"
+        ],
+        "reasoning": "This director is an Automotive specialist with a dominant Luxury, Cinematic aesthetic that elevates brand prestige. Their technical precision shines through controlled studio lighting setups, crisp specular highlights, and refined compositions across black and white seamless environments. Masterful macro detail work\u2014badges, taillights, and surface contours\u2014paired with smooth, deliberate camera moves delivers polished beauty shots with an immaculate finish. Ideal for premium car launches, high\u2011end product films, and luxury brand campaigns seeking sophistication over grit."
+      },
+      "industries": [
+        "Automotive"
+      ],
+      "styles": [
+        "Cinematic",
+        "Luxury"
+      ],
+      "techs": [
+        "Studio lighting setups"
+      ]
+    },
+    {
+      "id": "carVid_2.mp4",
+      "director": "dir_01_alexandraMartinez",
+      "type": "video",
+      "last_updated": "2025-12-04T20:26:16.564828",
+      "path": "./POC_Director_Library\\dir_01_alexandraMartinez\\carVid_2.mp4",
+      "tags": {
+        "artistic_qualities": [
+          "Anthemic",
+          "Brand Lifestyle",
+          "Cinematic",
+          "Dialogue-Driven",
+          "Emotional",
+          "Luxury",
+          "Naturalistic",
+          "Retro"
+        ],
+        "technical_qualities": [
+          "Available light shooting",
+          "Crane shots / Anamorphic",
+          "First person point of view",
+          "Lens flares / Haze / Steadicam drift",
+          "Whip pans / Matched cuts"
+        ],
+        "industry_experience": [
+          "Automotive",
+          "Energy & Utilities",
+          "Travel & Hospitality"
+        ],
+        "reasoning": "This director\u2019s core strength is Automotive brand lifestyle, delivering cinematic, naturalistic, and luxury-toned, dialogue-driven storytelling that feels aspirational. Technically, they excel with available-light mastery, aerial/drone and crane/anamorphic work, elegant lens flare and haze, smooth whip pans/matched cuts, first\u2011person POV, and refined macro detail shots. Their reels balance sweeping road vistas with intimate, shallow\u2011DOF craft moments to support VO-led narratives that elevate the brand. Versatility extends to Travel & Hospitality and Energy & Utilities, bringing the same emotive pacing and natural grandeur to those categories."
+      },
+      "industries": [
+        "Automotive",
+        "Energy & Utilities",
+        "Travel & Hospitality"
+      ],
+      "styles": [
+        "Anthemic",
+        "Brand Lifestyle",
+        "Cinematic",
+        "Dialogue-Driven",
+        "Emotional",
+        "Luxury",
+        "Naturalistic",
+        "Retro"
+      ],
+      "techs": [
+        "Available light shooting",
+        "Crane shots / Anamorphic",
+        "First person point of view",
+        "Lens flares / Haze / Steadicam drift",
+        "Whip pans / Matched cuts"
+      ]
+    },
+    {
+      "id": "cologneVid_1.mp4",
+      "director": "dir_01_alexandraMartinez",
+      "type": "video",
+      "last_updated": "2025-12-04T20:28:16.463732",
+      "path": "./POC_Director_Library\\dir_01_alexandraMartinez\\cologneVid_1.mp4",
+      "tags": {
+        "artistic_qualities": [
+          "Action",
+          "Brand Lifestyle",
+          "Cinematic",
+          "Dialogue-Driven",
+          "Emotional",
+          "Luxury",
+          "Tabletop"
+        ],
+        "technical_qualities": [
+          "Available light shooting",
+          "Lens flares / Haze / Steadicam drift",
+          "Slow-motion photography",
+          "Studio lighting setups"
+        ],
+        "industry_experience": [
+          "Beauty & Personal Care",
+          "Consumer Packaged Goods (CPG)",
+          "Fashion & Apparel"
+        ],
+        "reasoning": "This director\u2019s core lane is Luxury Fashion & Beauty, delivering cinematic brand\u2011lifestyle storytelling with a refined, emotional touch. The reel showcases polished black\u2011and\u2011white compositions, ocean and underwater scale, and tasteful dialogue to frame premium fragrance narratives. Technically, they demonstrate mastery of available\u2011light shooting, slow\u2011motion and underwater work, controlled specular highlights, lens\u2011flare atmospherics, and hero tabletop/product setups. Ideal for fragrance, fashion, and high\u2011end beauty campaigns seeking elevated visuals that feel aspirational yet authentic."
+      },
+      "industries": [
+        "Beauty & Personal Care",
+        "Consumer Packaged Goods (CPG)",
+        "Fashion & Apparel"
+      ],
+      "styles": [
+        "Action",
+        "Brand Lifestyle",
+        "Cinematic",
+        "Dialogue-Driven",
+        "Emotional",
+        "Luxury",
+        "Tabletop"
+      ],
+      "techs": [
+        "Available light shooting",
+        "Lens flares / Haze / Steadicam drift",
+        "Slow-motion photography",
+        "Studio lighting setups"
+      ]
+    },
+    {
+      "id": "jamesChenCV.txt",
+      "director": "dir_02_jamesChen",
+      "type": "document",
+      "last_updated": "2025-12-04T20:28:31.853474",
+      "path": "./POC_Director_Library\\dir_02_jamesChen\\jamesChenCV.txt",
+      "tags": {
+        "artistic_qualities": [
+          "Documentary",
+          "Authentic",
+          "Naturalistic",
+          "Cinematic"
+        ],
+        "technical_qualities": [
+          "Handheld",
+          "Available light",
+          "First-person POV"
+        ],
+        "industry_experience": [
+          "Non-Profit",
+          "Education",
+          "Real Estate"
+        ],
+        "keywords": [
+          "Non-Profit",
+          "Education",
+          "Real Estate",
+          "Documentary",
+          "Authentic",
+          "Naturalistic",
+          "Cinematic",
+          "Handheld",
+          "Available light",
+          "First-person POV"
+        ]
+      },
+      "industries": [
+        "Non-Profit",
+        "Education",
+        "Real Estate"
+      ],
+      "styles": [
+        "Documentary",
+        "Authentic",
+        "Naturalistic",
+        "Cinematic"
+      ],
+      "techs": [
+        "Handheld",
+        "Available light",
+        "First-person POV"
+      ]
+    },
+    {
+      "id": "jamesChenResume.pdf",
+      "director": "dir_02_jamesChen",
+      "type": "document",
+      "last_updated": "2025-12-04T20:29:15.802691",
+      "path": "./POC_Director_Library\\dir_02_jamesChen\\jamesChenResume.pdf",
+      "tags": {
+        "artistic_qualities": [
+          "Documentary",
+          "Experimental",
+          "Authentic",
+          "Naturalistic",
+          "Cinematic",
+          "Emotional",
+          "Observational",
+          "Poetic",
+          "Hybrid Doc-Fiction",
+          "Character-Driven",
+          "Immersive"
+        ],
+        "technical_qualities": [
+          "Handheld",
+          "Sound design",
+          "Archival footage"
+        ],
+        "industry_experience": [
+          "Entertainment",
+          "Non-Profit",
+          "Education"
+        ],
+        "keywords": [
+          "Entertainment",
+          "Non-Profit",
+          "Education",
+          "Documentary",
+          "Experimental",
+          "Authentic",
+          "Naturalistic",
+          "Cinematic",
+          "Emotional",
+          "Observational",
+          "Poetic",
+          "Hybrid Doc-Fiction",
+          "Character-Driven",
+          "Immersive",
+          "Handheld",
+          "Sound design",
+          "Archival footage",
+          "Kino Lorber",
+          "PBS POV",
+          "Topic",
+          "Kanopy"
+        ]
+      },
+      "industries": [
+        "Entertainment",
+        "Non-Profit",
+        "Education"
+      ],
+      "styles": [
+        "Documentary",
+        "Experimental",
+        "Authentic",
+        "Naturalistic",
+        "Cinematic",
+        "Emotional",
+        "Observational",
+        "Poetic",
+        "Hybrid Doc-Fiction",
+        "Character-Driven",
+        "Immersive"
+      ],
+      "techs": [
+        "Handheld",
+        "Sound design",
+        "Archival footage"
+      ]
+    },
+    {
+      "id": "nikeSpecVid_1.mp4",
+      "director": "dir_02_jamesChen",
+      "type": "video",
+      "last_updated": "2025-12-04T20:31:43.487992",
+      "path": "./POC_Director_Library\\dir_02_jamesChen\\nikeSpecVid_1.mp4",
+      "tags": {
+        "artistic_qualities": [
+          "Action",
+          "Anthemic",
+          "Authentic",
+          "Brand Lifestyle",
+          "Cinematic",
+          "Dialogue-Driven",
+          "Documentary",
+          "Emotional",
+          "Naturalistic",
+          "Retro"
+        ],
+        "technical_qualities": [
+          "Available light shooting",
+          "Camera flips and moves",
+          "First person point of view",
+          "Handheld camera work",
+          "In-Camera magic",
+          "Lens flares / Haze / Steadicam drift",
+          "Slow-motion photography",
+          "Studio lighting setups"
+        ],
+        "industry_experience": [
+          "Fashion & Apparel",
+          "Sports & Fitness"
+        ],
+        "reasoning": "A Sports & Fitness specialist with Fashion & Apparel fluency, this director crafts naturalistic, dialogue-driven, anthemic brand lifestyle stories with cinematic polish. Their work fuses gritty clay\u2011court realism with archival black\u2011and\u2011white and high\u2011contrast studio close\u2011ups for an authentic, emotional tone. Technically, they excel in available-light capture, purposeful slow motion, handheld action coverage and dynamic camera moves, plus POV and in\u2011camera practical effects with confident use of haze and flares. Ideal for global athletic brands seeking motivational, premium films that stay grounded and human."
+      },
+      "industries": [
+        "Fashion & Apparel",
+        "Sports & Fitness"
+      ],
+      "styles": [
+        "Action",
+        "Anthemic",
+        "Authentic",
+        "Brand Lifestyle",
+        "Cinematic",
+        "Dialogue-Driven",
+        "Documentary",
+        "Emotional",
+        "Naturalistic",
+        "Retro"
+      ],
+      "techs": [
+        "Available light shooting",
+        "Camera flips and moves",
+        "First person point of view",
+        "Handheld camera work",
+        "In-Camera magic",
+        "Lens flares / Haze / Steadicam drift",
+        "Slow-motion photography",
+        "Studio lighting setups"
+      ]
+    },
+    {
+      "id": "postItNoteVid_2.mp4",
+      "director": "dir_02_jamesChen",
+      "type": "video",
+      "last_updated": "2025-12-04T20:33:48.274069",
+      "path": "./POC_Director_Library\\dir_02_jamesChen\\postItNoteVid_2.mp4",
+      "tags": {
+        "artistic_qualities": [
+          "Cinematic",
+          "Comedic",
+          "Dialogue-Driven",
+          "Emotional",
+          "Luxury",
+          "Tabletop"
+        ],
+        "technical_qualities": [
+          "Crane shots / Anamorphic",
+          "In-Camera magic",
+          "Studio lighting setups",
+          "Whip pans / Matched cuts"
+        ],
+        "industry_experience": [
+          "Beauty & Personal Care",
+          "Consumer Packaged Goods (CPG)",
+          "Education",
+          "Entertainment & Media",
+          "Fashion & Apparel",
+          "Healthcare & Pharmaceuticals",
+          "Home & Lifestyle Products",
+          "Technology & Electronics"
+        ],
+        "reasoning": "This director excels in a dialogue-driven, cinematic tabletop style, making them a strong fit for Fashion & Apparel and Healthcare & Pharmaceuticals, with proven range across Education and Consumer Packaged Goods. Their technical craft showcases immaculate studio lighting, top-down macro product staging, overhead/crane compositions, and precise matched cuts, with tasteful practical in-camera effects adding texture. The reel blends emotional VO with occasional comedic beats, delivering premium, disciplined visuals that clarify complex ideas and elevate brand storytelling."
+      },
+      "industries": [
+        "Beauty & Personal Care",
+        "Consumer Packaged Goods (CPG)",
+        "Education",
+        "Entertainment & Media",
+        "Fashion & Apparel",
+        "Healthcare & Pharmaceuticals",
+        "Home & Lifestyle Products",
+        "Technology & Electronics"
+      ],
+      "styles": [
+        "Cinematic",
+        "Comedic",
+        "Dialogue-Driven",
+        "Emotional",
+        "Luxury",
+        "Tabletop"
+      ],
+      "techs": [
+        "Crane shots / Anamorphic",
+        "In-Camera magic",
+        "Studio lighting setups",
+        "Whip pans / Matched cuts"
+      ]
+    },
+    {
+      "id": "mayaSantos.txt",
+      "director": "dir_03_mayaSantos",
+      "type": "document",
+      "last_updated": "2025-12-04T20:34:07.156627",
+      "path": "./POC_Director_Library\\dir_03_mayaSantos\\mayaSantos.txt",
+      "tags": {
+        "artistic_qualities": [
+          "Emotional",
+          "Cinematic",
+          "Retro",
+          "Tabletop"
+        ],
+        "technical_qualities": [
+          "Static camera",
+          "Crash zooms",
+          "In-camera",
+          "Practical effects",
+          "Prosthetics",
+          "Macro lenses",
+          "Tabletop"
+        ],
+        "industry_experience": [
+          "Entertainment",
+          "Food & Beverage"
+        ],
+        "keywords": [
+          "Entertainment",
+          "Food & Beverage",
+          "Emotional",
+          "Cinematic",
+          "Retro",
+          "Tabletop",
+          "Static camera",
+          "Crash zooms",
+          "In-camera",
+          "Practical effects",
+          "Prosthetics",
+          "Macro lenses",
+          "Tabletop"
+        ]
+      },
+      "industries": [
+        "Entertainment",
+        "Food & Beverage"
+      ],
+      "styles": [
+        "Emotional",
+        "Cinematic",
+        "Retro",
+        "Tabletop"
+      ],
+      "techs": [
+        "Static camera",
+        "Crash zooms",
+        "In-camera",
+        "Practical effects",
+        "Prosthetics",
+        "Macro lenses",
+        "Tabletop"
+      ]
+    },
+    {
+      "id": "mayaSantosResume.pdf",
+      "director": "dir_03_mayaSantos",
+      "type": "document",
+      "last_updated": "2025-12-04T20:34:37.273318",
+      "path": "./POC_Director_Library\\dir_03_mayaSantos\\mayaSantosResume.pdf",
+      "tags": {
+        "artistic_qualities": [
+          "Horror",
+          "Thriller",
+          "Psychological",
+          "Supernatural",
+          "Atmospheric",
+          "Slow-Burn",
+          "Elevated",
+          "Neon-Noir",
+          "Found Footage",
+          "Gothic",
+          "Body Horror",
+          "Home Invasion",
+          "Creature-driven",
+          "Suspenseful",
+          "Tension-building",
+          "Practical Effects-Heavy",
+          "Classic Horror Homage",
+          "Cinematic",
+          "Female-led"
+        ],
+        "technical_qualities": [
+          "Practical Effects",
+          "Prosthetic Makeup",
+          "VFX",
+          "Night Shooting",
+          "Low-light Cinematography",
+          "Atmospheric Lighting",
+          "Stunt Coordination",
+          "Sound Design",
+          "Blood/Gore Choreography",
+          "Jump Scare Choreography",
+          "Creature Effects"
+        ],
+        "industry_experience": [
+          "Entertainment"
+        ],
+        "keywords": [
+          "Entertainment",
+          "Horror",
+          "Thriller",
+          "Psychological",
+          "Supernatural",
+          "Atmospheric",
+          "Slow-Burn",
+          "Elevated",
+          "Neon-Noir",
+          "Found Footage",
+          "Gothic",
+          "Body Horror",
+          "Home Invasion",
+          "Creature-driven",
+          "Suspenseful",
+          "Tension-building",
+          "Practical Effects-Heavy",
+          "Classic Horror Homage",
+          "Cinematic",
+          "Female-led",
+          "Practical Effects",
+          "Prosthetic Makeup",
+          "VFX",
+          "Night Shooting",
+          "Low-light Cinematography",
+          "Atmospheric Lighting",
+          "Stunt Coordination",
+          "Sound Design",
+          "Blood/Gore Choreography",
+          "Jump Scare Choreography",
+          "Creature Effects",
+          "A24",
+          "Blumhouse Productions",
+          "IFC Films",
+          "Netflix"
+        ]
+      },
+      "industries": [
+        "Entertainment"
+      ],
+      "styles": [
+        "Horror",
+        "Thriller",
+        "Psychological",
+        "Supernatural",
+        "Atmospheric",
+        "Slow-Burn",
+        "Elevated",
+        "Neon-Noir",
+        "Found Footage",
+        "Gothic",
+        "Body Horror",
+        "Home Invasion",
+        "Creature-driven",
+        "Suspenseful",
+        "Tension-building",
+        "Practical Effects-Heavy",
+        "Classic Horror Homage",
+        "Cinematic",
+        "Female-led"
+      ],
+      "techs": [
+        "Practical Effects",
+        "Prosthetic Makeup",
+        "VFX",
+        "Night Shooting",
+        "Low-light Cinematography",
+        "Atmospheric Lighting",
+        "Stunt Coordination",
+        "Sound Design",
+        "Blood/Gore Choreography",
+        "Jump Scare Choreography",
+        "Creature Effects"
+      ]
+    },
+    {
+      "id": "mayaSantosVid_1.mp4",
+      "director": "dir_03_mayaSantos",
+      "type": "video",
+      "last_updated": "2025-12-04T20:37:55.953251",
+      "path": "./POC_Director_Library\\dir_03_mayaSantos\\mayaSantosVid_1.mp4",
+      "tags": {
+        "artistic_qualities": [
+          "Action",
+          "Authentic",
+          "Cinematic",
+          "Dialogue-Driven",
+          "Documentary",
+          "Emotional",
+          "Naturalistic",
+          "Retro",
+          "Tabletop"
+        ],
+        "technical_qualities": [
+          "Available light shooting",
+          "Crane shots / Anamorphic",
+          "Handheld camera work",
+          "Studio lighting setups"
+        ],
+        "industry_experience": [
+          "Automotive",
+          "Education",
+          "Entertainment & Media",
+          "Non-Profit & Public Sector",
+          "Real Estate"
+        ],
+        "reasoning": "This director brings strong experience in Education and Entertainment & Media, with a naturalistic, dialogue-driven, documentary sensibility that feels authentic and emotionally grounded. Technically, they excel at available\u2011light shooting with motivated practicals and confident handheld coverage, while switching seamlessly to controlled studio setups for precision tabletop macro and stylized, anamorphic wides. Their cinematic pacing extends to dynamic chase and in\u2011car work, delivering urgency without losing observational truth. Ideal for school district campaigns, nonprofit/public\u2011sector narratives, and theatrical trailers that need grounded storytelling with a polished, cinematic finish."
+      },
+      "industries": [
+        "Automotive",
+        "Education",
+        "Entertainment & Media",
+        "Non-Profit & Public Sector",
+        "Real Estate"
+      ],
+      "styles": [
+        "Action",
+        "Authentic",
+        "Cinematic",
+        "Dialogue-Driven",
+        "Documentary",
+        "Emotional",
+        "Naturalistic",
+        "Retro",
+        "Tabletop"
+      ],
+      "techs": [
+        "Available light shooting",
+        "Crane shots / Anamorphic",
+        "Handheld camera work",
+        "Studio lighting setups"
+      ]
+    },
+    {
+      "id": "mayaSantosVid_2.mp4",
+      "director": "dir_03_mayaSantos",
+      "type": "video",
+      "last_updated": "2025-12-04T20:40:48.066949",
+      "path": "./POC_Director_Library\\dir_03_mayaSantos\\mayaSantosVid_2.mp4",
+      "tags": {
+        "artistic_qualities": [
+          "Action",
+          "Cinematic",
+          "Dialogue-Driven",
+          "Emotional",
+          "Luxury",
+          "Naturalistic",
+          "Retro"
+        ],
+        "technical_qualities": [
+          "Available light shooting",
+          "Crane shots / Anamorphic",
+          "First person point of view",
+          "Handheld camera work",
+          "In-Camera magic",
+          "Lens flares / Haze / Steadicam drift",
+          "Slow-motion photography",
+          "Studio lighting setups",
+          "VFX-heavy post-production",
+          "Whip pans / Matched cuts"
+        ],
+        "industry_experience": [
+          "Automotive",
+          "Entertainment & Media",
+          "Fashion & Apparel",
+          "Food & Beverage",
+          "Non-Profit & Public Sector",
+          "Telecommunications"
+        ],
+        "reasoning": "This director\u2019s core lane is Entertainment & Media, with a cinematic, dialogue\u2011driven voice that leans retro and delivers emotionally charged action and suspense with polish. Technically, they excel in precision studio lighting and available\u2011light realism, anamorphic/crane movement, lens\u2011flare/haze atmospherics, VFX\u2011forward sequences, whip\u2011pan/matched\u2011cut transitions, first\u2011person POV, handheld energy, slow\u2011motion cadence, and refined in\u2011camera practicals. Their reel demonstrates range across Telecommunications/Public Sector, Automotive, Fashion & Apparel, and Food & Beverage while maintaining cohesive narrative intensity. Ideal for theatrical trailers, genre features, prestige series, and high\u2011end brand films seeking sophisticated mood, clear character voice, and muscular craft."
+      },
+      "industries": [
+        "Automotive",
+        "Entertainment & Media",
+        "Fashion & Apparel",
+        "Food & Beverage",
+        "Non-Profit & Public Sector",
+        "Telecommunications"
+      ],
+      "styles": [
+        "Action",
+        "Cinematic",
+        "Dialogue-Driven",
+        "Emotional",
+        "Luxury",
+        "Naturalistic",
+        "Retro"
+      ],
+      "techs": [
+        "Available light shooting",
+        "Crane shots / Anamorphic",
+        "First person point of view",
+        "Handheld camera work",
+        "In-Camera magic",
+        "Lens flares / Haze / Steadicam drift",
+        "Slow-motion photography",
+        "Studio lighting setups",
+        "VFX-heavy post-production",
+        "Whip pans / Matched cuts"
+      ]
+    }
+  ]
+}
